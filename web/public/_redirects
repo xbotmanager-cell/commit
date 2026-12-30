@@ -1,0 +1,2 @@
+# LUPIVERSE deep links: /game/<slug> opens that exact game (SPA fallback)
+/* /index.html 200

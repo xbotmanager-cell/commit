@@ -1,0 +1,39 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0, viewport-fit=cover" />
+    <title>LUPIVERSE — Games • Apps • Mods</title>
+    <meta name="description" content="LUPIVERSE: download games, apps and mods — free, clean, one tap." />
+    <!-- Share preview (Open Graph). Per-game previews: share links are
+         https://games.lupinverse.site/game/<slug>; the app opens that exact
+         game. Static hosting serves these default tags; for per-game OG
+         title/image, put an edge function in front of /game/* that reads the
+         game row from Supabase and injects og:title/og:image (cover_url). -->
+    <meta property="og:type" content="website" />
+    <meta property="og:site_name" content="LUPIVERSE" />
+    <meta property="og:title" content="LUPIVERSE — Games • Apps • Mods" />
+    <meta property="og:description" content="Download games, apps and mods — free, clean, one tap." />
+    <meta property="og:image" content="https://games.lupinverse.site/og-image.png" />
+    <meta property="og:url" content="https://games.lupinverse.site/" />
+    <meta name="twitter:card" content="summary_large_image" />
+    <meta name="twitter:title" content="LUPIVERSE — Games • Apps • Mods" />
+    <meta name="twitter:image" content="https://games.lupinverse.site/og-image.png" />
+    <meta name="theme-color" content="#d9d4f5" />
+    <link rel="manifest" href="./manifest.webmanifest" />
+    <link rel="icon" type="image/png" href="./icons/icon-192.png" />
+    <link rel="apple-touch-icon" href="./icons/icon-180.png" />
+    <meta name="mobile-web-app-capable" content="yes" />
+    <meta name="apple-mobile-web-app-capable" content="yes" />
+    <meta name="apple-mobile-web-app-status-bar-style" content="default" />
+  </head>
+  <body>
+    <div id="root"></div>
+    <script type="module" src="/src/main.jsx"></script>
+    <script>
+      if ('serviceWorker' in navigator && location.protocol.startsWith('http')) {
+        window.addEventListener('load', () => navigator.serviceWorker.register('./sw.js').catch(() => {}))
+      }
+    </script>
+  </body>
+</html>
